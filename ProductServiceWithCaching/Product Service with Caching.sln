@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ProductServiceWithCaching", "ProductServiceWithCaching.csproj", "{BFA16ADB-1ACC-48CE-B4AB-341D2F38C8AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductServiceWithCachingTests", "..\ProductServiceWithCachingTests\ProductServiceWithCachingTests.csproj", "{C5FA6E2B-0081-48D1-B9D5-014F258E0A16}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFA16ADB-1ACC-48CE-B4AB-341D2F38C8AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFA16ADB-1ACC-48CE-B4AB-341D2F38C8AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFA16ADB-1ACC-48CE-B4AB-341D2F38C8AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFA16ADB-1ACC-48CE-B4AB-341D2F38C8AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5FA6E2B-0081-48D1-B9D5-014F258E0A16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5FA6E2B-0081-48D1-B9D5-014F258E0A16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5FA6E2B-0081-48D1-B9D5-014F258E0A16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5FA6E2B-0081-48D1-B9D5-014F258E0A16}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {67968282-B010-4236-AEEE-2EEDB2F1F820}
+	EndGlobalSection
+EndGlobal
